@@ -2,12 +2,12 @@
   "versionCode": 4,
   "versionName": "v1.2.0",
   "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.2.0/Neron.play.v1.2.0.apk",
-  "notes": "Thêm hệ thống thông báo & kiểm tra cập nhật tự động, khôi phục đúng bài hát và mốc thời gian phát.",
+  "notes": "Thêm tính năng thông báo, list nhạc trong thư mục đang phát.",
   "notices": [
     {
-      "id": 7,
-      "title": "Test #7 — Thông báo sạch sau khi dọn JSON",
-      "message": "Đã xóa toàn bộ thông báo test cũ (1–6) và bắt đầu đánh số mới từ id 7.\n\n1. Xác nhận popup bật lên khi GitHub đồng bộ xong.\n2. Bấm OK để đánh dấu đã đọc.\n3. Vào menu 3 gạch (≡) → Thông báo để xác nhận danh sách chỉ còn duy nhất tin #7 này."
+      "id": 8,
+      "title": "Neron Play v1.2.0",
+      "message": "Chào mừng các bạn đến với phiên bản 1.2.0"
     }
   ]
 }
