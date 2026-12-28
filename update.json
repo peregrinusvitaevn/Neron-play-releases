@@ -5,6 +5,11 @@
   "notes": "Vá lỗi chuyển sang bài đầu thư mục kế khi hết bài cuối và khôi phục đúng bài cùng mốc thời gian phát sau khi mở lại app.",
   "notices": [
     {
+      "id": 3,
+      "title": "Thư chúc Tết — Cảm ơn bạn đã đồng hành cùng Neron Play",
+      "message": "Chào bạn,\n\nNhân dịp đầu năm mới, đội ngũ phát triển Neron Play xin gửi lời chúc sức khỏe, bình an, vạn sự như ý và thật nhiều năng lượng tích cực đến bạn cùng gia đình.\n\n1. Nhìn lại hành trình đồng hành\nNeron Play được xây dựng với mong muốn tạo ra một trình phát nhạc Hi-Res trên Android thật gọn nhẹ, sạch sẽ, không quảng cáo, tôn trọng cấu trúc thư mục mà bạn tự sắp xếp và giữ trọn trải nghiệm nghe nhạc nguyên bản.\n\n2. Những nâng cấp đã hoàn thiện\n- Tự động lưu và khôi phục chính xác bài hát cùng mốc thời gian đang nghe dở khi mở lại ứng dụng hoặc thoát từ đa nhiệm.\n- Bấm trực tiếp vào tên bài hát hoặc dòng Thư mục trong mục thông tin (i) để mở nhanh đúng thư mục chứa bài đang phát.\n- Làm mới giao diện Thông báo trong menu 3 gạch (≡): danh sách gọn gàng hiển thị xem trước 2 dòng, badge đỏ đếm tin chưa đọc, bấm vào đọc toàn không gian không lẫn tin khác, chữ tự xuống dòng cuộn dọc mượt mà và dùng thao tác Back trên điện thoại để quay lại.\n- Tự động kiểm tra thông báo và bản cập nhật mỗi khi mở lại app (ON_START) cũng như định kỳ mỗi 2 phút.\n\n3. Kế hoạch sắp tới\nỨng dụng sẽ tiếp tục tối ưu khả năng xử lý âm thanh, cải thiện độ ổn định khi phát nền dài giờ và nghiên cứu hỗ trợ thêm các nguồn lưu trữ ngoài như thẻ nhớ, USB/SSD cũng như NAS nội bộ (SMB/WebDAV/DLNA).\n\n4. Lời cảm ơn\nMỗi góp ý hay báo lỗi của bạn đều giúp Neron Play hoàn thiện hơn từng ngày. Chúc bạn năm mới thật nhiều niềm vui và những bản nhạc hay.\n\nTrân trọng,\nHồ Xuân Tùng — Neron Play"
+    },
+    {
       "id": 2,
       "title": "28/12/2026 - THÔNG BÁO MỚI",
       "message": "Nội dung test thông báo mới nhất trên Neron Play. Bạn có thể cuộn dọc nếu nội dung dài, sau đó bấm OK để đánh dấu đã đọc."
