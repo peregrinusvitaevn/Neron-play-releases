@@ -2,5 +2,17 @@
   "versionCode": 3,
   "versionName": "v1.1.1",
   "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.1.1/Neron.play.v1.1.1.apk",
-  "notes": "Vá lỗi chuyển sang bài đầu thư mục kế khi hết bài cuối và khôi phục đúng bài cùng mốc thời gian phát sau khi mở lại app."
+  "notes": "Vá lỗi chuyển sang bài đầu thư mục kế khi hết bài cuối và khôi phục đúng bài cùng mốc thời gian phát sau khi mở lại app.",
+  "notices": [
+    {
+      "id": 2,
+      "title": "28/12/2026 - THÔNG BÁO MỚI",
+      "message": "Nội dung test thông báo mới nhất trên Neron Play. Bạn có thể cuộn dọc nếu nội dung dài, sau đó bấm OK để đánh dấu đã đọc."
+    },
+    {
+      "id": 1,
+      "title": "Thông báo cũ",
+      "message": "Nội dung thông báo trước đó để kiểm tra trạng thái in đậm khi chưa đọc."
+    }
+  ]
 }
