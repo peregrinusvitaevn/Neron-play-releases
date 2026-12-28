@@ -1,7 +1,7 @@
 {
   "versionCode": 4,
   "versionName": "v1.2.0",
-  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.2.0/Neron.play.v1.2.0.apk",
+  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/tag/v1.2.0",
   "notes": "Thêm tính năng thông báo, list nhạc trong thư mục đang phát.",
   "notices": [
     {
