@@ -1,38 +1,13 @@
 {
-  "versionCode": 3,
-  "versionName": "v1.1.1",
-  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.1.1/Neron.play.v1.1.1.apk",
-  "notes": "Vá lỗi chuyển sang bài đầu thư mục kế khi hết bài cuối và khôi phục đúng bài cùng mốc thời gian phát sau khi mở lại app.",
+  "versionCode": 4,
+  "versionName": "v1.2.0",
+  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.2.0/Neron.play.v1.2.0.apk",
+  "notes": "Thêm hệ thống thông báo & kiểm tra cập nhật tự động, khôi phục đúng bài hát và mốc thời gian phát.",
   "notices": [
     {
-      "id": 6,
-      "title": "29/12/2026 - Test #6 (tin mới nhất)",
-      "message": "Thông báo test thứ 6 trên Neron Play.\n\n1. Xác nhận popup bật lên khi chuyển từ đa nhiệm về hoặc mở lại app sau khi GitHub raw đã đồng bộ.\n2. Bấm OK để đánh dấu đã đọc và kiểm tra badge đỏ giảm đúng 1.\n3. Vào menu 3 gạch (≡) → Thông báo để xác nhận tin 6 nằm đầu danh sách và các tin cũ vẫn giữ nguyên."
-    },
-    {
-      "id": 5,
-      "title": "29/12/2026 - Test xuyên cache sau khi sửa update.json",
-      "message": "Thông báo test #5 trên Neron Play.\n\n1. Kiểm tra tự bật popup khi vừa mở app hoặc quay lại từ đa nhiệm (ON_START).\n2. Kiểm tra cuộn dọc nội dung dài trong hộp thoại rồi bấm OK để đánh dấu đã đọc.\n3. Mở menu 3 gạch (≡) → Thông báo để xác nhận danh sách cũ (id 4, 3, 2, 1) vẫn còn đủ và badge đỏ giảm đúng 1."
-    },
-    {
-      "id": 4,
-      "title": "Test #4 — Kiểm tra ON_START & xuyên cache GitHub",
-      "message": "Nếu thông báo này bung lên ngay khi bạn vừa mở app hoặc quay lại từ đa nhiệm (không cần đợi 2 phút), nghĩa là cơ chế chống cache (?t=timestamp + Cache-Control: no-cache) trong UpdateManager.kt và LifecycleEventObserver.ON_START trong MainActivity.kt đã hoạt động chuẩn.\n\nBạn hãy thử cuộn nhẹ xuống dưới, bấm OK để đánh dấu đã đọc, sau đó vào menu 3 gạch (≡) → Thông báo để kiểm tra badge đỏ đã mất và tiêu đề chuyển sang trạng thái thường chưa."
-    },
-    {
-      "id": 3,
-      "title": "Thư chúc Tết — Cảm ơn bạn đã đồng hành cùng Neron Play",
-      "message": "Chào bạn,\n\nNhân dịp đầu năm mới, đội ngũ phát triển Neron Play xin gửi lời chúc sức khỏe, bình an, vạn sự như ý và thật nhiều năng lượng tích cực đến bạn cùng gia đình.\n\n1. Nhìn lại hành trình đồng hành\nNeron Play được xây dựng với mong muốn tạo ra một trình phát nhạc Hi-Res trên Android thật gọn nhẹ, sạch sẽ, không quảng cáo, tôn trọng cấu trúc thư mục mà bạn tự sắp xếp và giữ trọn trải nghiệm nghe nhạc nguyên bản.\n\n2. Những nâng cấp đã hoàn thiện\n- Tự động lưu và khôi phục chính xác bài hát cùng mốc thời gian đang nghe dở khi mở lại ứng dụng hoặc thoát từ đa nhiệm.\n- Bấm trực tiếp vào tên bài hát hoặc dòng Thư mục trong mục thông tin (i) để mở nhanh đúng thư mục chứa bài đang phát.\n- Làm mới giao diện Thông báo trong menu 3 gạch (≡): danh sách gọn gàng hiển thị xem trước 2 dòng, badge đỏ đếm tin chưa đọc, bấm vào đọc toàn không gian không lẫn tin khác, chữ tự xuống dòng cuộn dọc mượt mà và dùng thao tác Back trên điện thoại để quay lại.\n- Tự động kiểm tra thông báo và bản cập nhật mỗi khi mở lại app (ON_START) cũng như định kỳ mỗi 2 phút.\n\n3. Kế hoạch sắp tới\nỨng dụng sẽ tiếp tục tối ưu khả năng xử lý âm thanh, cải thiện độ ổn định khi phát nền dài giờ và nghiên cứu hỗ trợ thêm các nguồn lưu trữ ngoài như thẻ nhớ, USB/SSD cũng như NAS nội bộ (SMB/WebDAV/DLNA).\n\n4. Lời cảm ơn\nMỗi góp ý hay báo lỗi của bạn đều giúp Neron Play hoàn thiện hơn từng ngày. Chúc bạn năm mới thật nhiều niềm vui và những bản nhạc hay.\n\nTrân trọng,\nHồ Xuân Tùng — Neron Play"
-    },
-    {
-      "id": 2,
-      "title": "28/12/2026 - THÔNG BÁO MỚI",
-      "message": "Nội dung test thông báo mới nhất trên Neron Play. Bạn có thể cuộn dọc nếu nội dung dài, sau đó bấm OK để đánh dấu đã đọc."
-    },
-    {
-      "id": 1,
-      "title": "Thông báo cũ",
-      "message": "Nội dung thông báo trước đó để kiểm tra trạng thái in đậm khi chưa đọc."
+      "id": 7,
+      "title": "Test #7 — Thông báo sạch sau khi dọn JSON",
+      "message": "Đã xóa toàn bộ thông báo test cũ (1–6) và bắt đầu đánh số mới từ id 7.\n\n1. Xác nhận popup bật lên khi GitHub đồng bộ xong.\n2. Bấm OK để đánh dấu đã đọc.\n3. Vào menu 3 gạch (≡) → Thông báo để xác nhận danh sách chỉ còn duy nhất tin #7 này."
     }
   ]
 }
