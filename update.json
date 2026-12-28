@@ -1,6 +1,6 @@
 {
   "versionCode": 2,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v2.0/NeronPlay-v2.0.apk",
-  "notes": "Cập nhật mới cho Neron Play."
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.1/Neron.play.v1.1.apk",
+  "notes": "Hỗ trợ liên hệ qua email và mở kho phát hành GitHub trực tiếp từ ứng dụng. Tích hợp kiểm tra cập nhật tự động thông qua GitHub."
 }
