@@ -5,6 +5,11 @@
   "notes": "Vá lỗi chuyển sang bài đầu thư mục kế khi hết bài cuối và khôi phục đúng bài cùng mốc thời gian phát sau khi mở lại app.",
   "notices": [
     {
+      "id": 6,
+      "title": "29/12/2026 - Test #6 (tin mới nhất)",
+      "message": "Thông báo test thứ 6 trên Neron Play.\n\n1. Xác nhận popup bật lên khi chuyển từ đa nhiệm về hoặc mở lại app sau khi GitHub raw đã đồng bộ.\n2. Bấm OK để đánh dấu đã đọc và kiểm tra badge đỏ giảm đúng 1.\n3. Vào menu 3 gạch (≡) → Thông báo để xác nhận tin 6 nằm đầu danh sách và các tin cũ vẫn giữ nguyên."
+    },
+    {
       "id": 5,
       "title": "29/12/2026 - Test xuyên cache sau khi sửa update.json",
       "message": "Thông báo test #5 trên Neron Play.\n\n1. Kiểm tra tự bật popup khi vừa mở app hoặc quay lại từ đa nhiệm (ON_START).\n2. Kiểm tra cuộn dọc nội dung dài trong hộp thoại rồi bấm OK để đánh dấu đã đọc.\n3. Mở menu 3 gạch (≡) → Thông báo để xác nhận danh sách cũ (id 4, 3, 2, 1) vẫn còn đủ và badge đỏ giảm đúng 1."
