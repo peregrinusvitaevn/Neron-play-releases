@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.1/Neron.play.v1.1.apk",
-  "notes": "Hỗ trợ liên hệ qua email và mở kho phát hành GitHub trực tiếp từ ứng dụng. Tích hợp kiểm tra cập nhật tự động thông qua GitHub."
+  "versionCode": 3,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.1.1/Neron.play.v1.1.1.apk",
+  "notes": "Vá lỗi chuyển sang bài đầu thư mục kế khi hết bài cuối và khôi phục đúng bài cùng mốc thời gian phát sau khi mở lại app."
 }
