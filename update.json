@@ -1,9 +1,16 @@
 {
-  "versionCode": 4,
-  "versionName": "v1.2.0",
-  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.2.0/Neron.Play.v1.2.0.apk",
-  "notes": "Thêm tính năng thông báo, list nhạc trong thư mục đang phát.",
+  "versionCode": 5,
+  "versionName": "v1.3.0",
+  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.3.0/Neron.Play.v1.3.0.apk",
+  "notes": "Tối ưu mục thông báo, sửa lỗi cập nhật tự động qua thông báo và đồng bộ thiết bị.",
   "notices": [
+    {
+      "id": 10,
+      "title": "Neron Play v1.3.0",
+      "message": "Bản cập nhật Neron Play 1.3.0 đã phát hành các bạn có thể cập nhật qua thông báo hoặc ấn tại đây.",
+      "actionLabel": "Tải tại đây",
+      "actionUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.3.0/Neron.Play.v1.3.0.apk"
+    },
     {
       "id": 9,
       "title": "Sắp ra mắt Neron Play v1.3.0",
