@@ -5,21 +5,9 @@
   "notes": "Tối ưu mục thông báo, sửa lỗi cập nhật tự động qua thông báo và đồng bộ thiết bị.",
   "notices": [
     {
-      "id": 10,
-      "title": "Neron Play v1.3.0",
-      "message": "Bản cập nhật Neron Play 1.3.0 đã phát hành các bạn có thể cập nhật qua thông báo hoặc ấn tại đây.",
-      "actionLabel": "Tải tại đây",
-      "actionUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.3.0/Neron.Play.v1.3.0.apk"
-    },
-    {
-      "id": 9,
-      "title": "Sắp ra mắt Neron Play v1.3.0",
-      "message": "Xin chào tất cả các bạn, chuẩn bị có bản cập nhật mới mang tên Neron Play v1.3.0. Nội dung bản cập nhật sẽ tối ưu lại tính năng thông báo, sửa lỗi cập nhật qua thông báo với lỗi là \"không thể tải về\".\n\nHãy đón chờ phiên bản mới nhé các bạn. Trân trọng!"
-    },
-    {
-      "id": 8,
-      "title": "Neron Play v1.2.0",
-      "message": "Chào mừng các bạn đến với phiên bản 1.2.0"
+      "id": 11,
+      "title": "Thông báo từ Neron Play",
+      "message": "Xin chào các bạn những người dùng Neron Play. Các bạn có khỏe không? Mình rất mong nhận được phản hồi góp ý cải thiện và thêm tính năng mới cho Neron Play nhé hãy gửi mail cho mình qua mục \"giới thiệu\" trong Neron Play nhé. Trân trọng!"
     }
   ]
 }
