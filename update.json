@@ -5,6 +5,11 @@
   "notes": "Tối ưu mục thông báo, sửa lỗi cập nhật tự động qua thông báo và đồng bộ thiết bị.",
   "notices": [
     {
+      "id": 12,
+      "title": "Thông báo từ Neron Play",
+      "message": "Xin chào tất cả các bạn, những người dùng Neron Play. Hãy đóng góp cho Neron Play hoàn thiện hơn cũng như các bạn muốn thêm tính năng nào hoặc báo lỗi hãy điền biểu mẫu tại đây: https://docs.google.com/forms/d/e/1FAIpQLScJLEpbDfjiWqfQ6_dgCLVlMHOeObdd9roX5yZBreoJQoaG5g/viewform?usp=dialog\nTrân trọng!"
+    },
+    {
       "id": 11,
       "title": "Thông báo từ Neron Play",
       "message": "Xin chào các bạn những người dùng Neron Play. Các bạn có khỏe không? Mình rất mong nhận được phản hồi góp ý cải thiện và thêm tính năng mới cho Neron Play nhé hãy gửi mail cho mình qua mục \"giới thiệu\" trong Neron Play nhé. Trân trọng!"
