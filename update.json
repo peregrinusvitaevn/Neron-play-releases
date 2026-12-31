@@ -5,16 +5,16 @@
   "notes": "Tối ưu mục thông báo, sửa lỗi cập nhật tự động qua thông báo và đồng bộ thiết bị.",
   "notices": [
     {
+      "id": 17,
+      "title": "CHÚC MỪNG NĂM MỚI 2027",
+      "message": "Xin chào tất cả các bạn, những người dùng Neron Play. Chỉ còn ít phút nữa thôi là khép lại năm 2026. Chúc các bạn 1 năm 2027 bình an và may mắn! Hãy cùng với Neron Play phát triển tốt hơn trong năm 2027 nhé. Happy New Year 2027!!!"
+    },
+    {
       "id": 16,
       "title": "Thông báo từ Neron Play",
       "message": "Xin chào tất cả các bạn, những người dùng Neron Play. Hãy đóng góp cho Neron Play hoàn thiện hơn cũng như các bạn muốn thêm tính năng nào hoặc báo lỗi hãy điền biểu mẫu tại nút bên dưới.\nTrân trọng!",
       "actionLabel": "Gửi tại đây",
       "actionUrl": "https://docs.google.com/forms/d/e/1FAIpQLScJLEpbDfjiWqfQ6_dgCLVlMHOeObdd9roX5yZBreoJQoaG5g/viewform"
-    },
-    {
-      "id": 11,
-      "title": "Thông báo từ Neron Play",
-      "message": "Xin chào các bạn những người dùng Neron Play. Các bạn có khỏe không? Mình rất mong nhận được phản hồi góp ý cải thiện và thêm tính năng mới cho Neron Play nhé hãy gửi mail cho mình qua mục \"giới thiệu\" trong Neron Play nhé. Trân trọng!"
     }
   ]
 }
