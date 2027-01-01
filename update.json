@@ -1,18 +1,28 @@
 {
-  "versionCode": 5,
-  "versionName": "v1.3.0",
-  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.3.0/Neron.Play.v1.3.0.apk",
-  "notes": "Tối ưu mục thông báo, sửa lỗi cập nhật tự động qua thông báo và đồng bộ thiết bị.",
+  "versionCode": 6,
+  "versionName": "v1.4.0",
+  "apkUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.4.0/Neron.Play.v1.4.0.apk",
+  "notes": "Neron Play v1.4.0: làm mới logo & hiệu ứng quét sáng, tích chọn 2 chiều + mục Đã chọn, chữ chạy tên dài, thêm ngày thông báo và tối ưu phát lại.",
   "notices": [
+    {
+      "id": 18,
+      "title": "THÔNG BÁO CẬP NHẬT",
+      "message": "Cập nhật Neron Play v1.4.0: Làm mới logo & sparkle, tích chọn 2 chiều + mục Đã chọn, chữ chạy tên dài, thêm ngày thông báo và tối ưu phát lại.\nTải trực tiếp: https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.4.0/Neron.Play.v1.4.0.apk",
+      "publishedAt": "01/01/2027",
+      "actionLabel": "Tải v1.4.0",
+      "actionUrl": "https://github.com/peregrinusvitaevn/Neron-play-releases/releases/download/v1.4.0/Neron.Play.v1.4.0.apk"
+    },
     {
       "id": 17,
       "title": "CHÚC MỪNG NĂM MỚI 2027",
-      "message": "Xin chào tất cả các bạn, những người dùng Neron Play. Chỉ còn ít phút nữa thôi là khép lại năm 2026. Chúc các bạn 1 năm 2027 bình an và may mắn! Hãy cùng với Neron Play phát triển tốt hơn trong năm 2027 nhé. Happy New Year 2027!!!"
+      "message": "Xin chào tất cả các bạn, những người dùng Neron Play. Chỉ còn ít phút nữa thôi là khép lại năm 2026. Chúc các bạn 1 năm 2027 bình an và may mắn! Hãy cùng với Neron Play phát triển tốt hơn trong năm 2027 nhé. Happy New Year 2027!!!",
+      "publishedAt": "31/12/2026"
     },
     {
       "id": 16,
       "title": "Thông báo từ Neron Play",
       "message": "Xin chào tất cả các bạn, những người dùng Neron Play. Hãy đóng góp cho Neron Play hoàn thiện hơn cũng như các bạn muốn thêm tính năng nào hoặc báo lỗi hãy điền biểu mẫu tại nút bên dưới.\nTrân trọng!",
+      "publishedAt": "",
       "actionLabel": "Gửi tại đây",
       "actionUrl": "https://docs.google.com/forms/d/e/1FAIpQLScJLEpbDfjiWqfQ6_dgCLVlMHOeObdd9roX5yZBreoJQoaG5g/viewform"
     }
